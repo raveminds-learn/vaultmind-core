@@ -1,0 +1,1 @@
+{"name": "CSV Watch - Auto Ingestion", "nodes": [], "note": "Import this into n8n. Watches the uploads folder for new CSV files and triggers ingestion."}
